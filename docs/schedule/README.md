@@ -19,6 +19,7 @@
 | React/Next.js | [前期サイト（Xeory Extension）のコンポーネント化](前期サイトのコンポーネント化.md)                      |
 | React/Next.js | [Vercelデプロイ・環境変数](Vercelデプロイ・環境変数.md)                                                 |
 | ツール設定    | [テスト実装（Vitest）](テスト実装（Vitest）.md)                                                         |
+| ツール設定    | [CI導入（GitHub Actionsでlint・テストを自動実行）](CI導入（GitHub-Actions）.md)                         |
 | React/Next.js | [Next.js入門](Next.js入門.md)                                                                           |
 | React/Next.js | [デザインシステムを知る・選ぶ・ブログUIを作る](デザインシステム・ブログUI.md)                           |
 | React/Next.js | [microCMS入門（アカウント・スキーマ・入稿）](microCMS入門.md)                                           |

@@ -3,7 +3,6 @@
 - 日付: 未定
 - 分類: React/Next.js
 - 完了: [ ]
-- Notion: https://app.notion.com/3a900b59eb1581de8bf5fca157119db0
 
 ---
 
@@ -25,7 +24,7 @@
 
 ### 3. 動的metadata
 
-記事詳細ページ（単位9）に `generateMetadata` を追加し、**microCMSの記事タイトル・サムネイルがそのままOGPになる**ようにする。
+記事詳細ページに `generateMetadata` を追加し、**microCMSの記事タイトル・サムネイルがそのままOGPになる**ようにする。
 
 ### 4. OGP画像の設定
 

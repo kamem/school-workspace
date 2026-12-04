@@ -3,7 +3,6 @@
 - 日付: 2026-11-13
 - 分類: React/Next.js
 - 完了: [ ]
-- Notion: https://app.notion.com/3a100b59eb15811d8dccc7f587abfde1
 
 ---
 
@@ -30,6 +29,10 @@ Vite + Reactとの違い（ルーティング・SSR・画像最適化などが�
 ### 5. `Link` でページ間を遷移させる
 
 ### 6. GitHubへpush
+
+### 7. Vercelに連携する
+
+[Vercelデプロイ回](Vercelデプロイ・環境変数.md)と同じ手順で、Next.jsプロジェクトも新しいプロジェクトとして連携しておく。以降はpushするだけで本番に反映される。
 
 ## 注意
 

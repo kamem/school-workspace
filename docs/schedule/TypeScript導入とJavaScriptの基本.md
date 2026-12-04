@@ -3,7 +3,6 @@
 - 日付: 2026-09-18
 - 分類: JavaScript
 - 完了: [ ]
-- Notion: https://app.notion.com/3a200b59eb15813c907bd00d49f7adce
 
 ---
 
@@ -19,7 +18,7 @@ TS＝JSに型を足したもの。ブラウザで動くのはJS、TSは開発中
 
 ### 2. 既存プロジェクトにTypeScriptを導入する
 
-単位2のプロジェクトに `npm install -D typescript` → `.js` を `.ts` 化して「後から足せる」を体験する（ViteはそのままTSを解釈できる）。
+Vite入門で作ったプロジェクトに `npm install -D typescript` → `.js` を `.ts` 化して「後から足せる」を体験する（ViteはそのままTSを解釈できる）。
 
 ### 3. JSの基本をTSで書きながら覚える
 
